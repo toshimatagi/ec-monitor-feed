@@ -5,7 +5,16 @@
     <link>https://github.com/</link>
     <description>ECサイトの新商品・在庫復活・予約開始を検知するフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:35:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:56:27 +0000</lastBuildDate>
+    <item>
+      <title>【更新】ポケモンカードゲーム MEGA 拡張パック アビスアイ BOX</title>
+      <link>https://www.amazon.co.jp/dp/B0GP9QHQ3Y?tag=tcgauthority-22</link>
+      <description>Amazon | ¥8,613
+▼購入はこちら
+https://www.amazon.co.jp/dp/B0GP9QHQ3Y?tag=tcgauthority-22</description>
+      <pubDate>Sun, 29 Nov 2026 01:56:27 +0000</pubDate>
+      <guid isPermaLink="false">amazon_B0GP9QHQ3Y_20261129105627</guid>
+    </item>
     <item>
       <title>【更新】ポケモンカードゲーム MEGA 30th CELEBRATION カードセット サルノリ・ヒバニー・メッソン</title>
       <link>https://www.amazon.co.jp/dp/B0GXCTRZ8L?tag=tcgauthority-22</link>
@@ -446,15 +455,6 @@ https://www.amazon.co.jp/dp/B0GXCC7W7Q?tag=tcgauthority-22</description>
 https://www.amazon.co.jp/dp/B0HPRX138T?tag=tcgauthority-22</description>
       <pubDate>Sat, 28 Nov 2026 12:15:03 +0000</pubDate>
       <guid isPermaLink="false">amazon_B0HPRX138T_20261128211503</guid>
-    </item>
-    <item>
-      <title>【更新】ポケモンカードゲーム MEGA 30th CELEBRATION カードセット フシギダネ・ヒトカゲ・ゼニガメ</title>
-      <link>https://www.amazon.co.jp/dp/B0GXCYMRGL?tag=tcgauthority-22</link>
-      <description>Amazon | ¥2,800
-▼購入はこちら
-https://www.amazon.co.jp/dp/B0GXCYMRGL?tag=tcgauthority-22</description>
-      <pubDate>Sat, 28 Nov 2026 12:15:03 +0000</pubDate>
-      <guid isPermaLink="false">amazon_B0GXCYMRGL_20261128211503</guid>
     </item>
   </channel>
 </rss>
