@@ -5,7 +5,16 @@
     <link>https://github.com/</link>
     <description>ECサイトの新商品・在庫復活・予約開始を検知するフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:26:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:42:02 +0000</lastBuildDate>
+    <item>
+      <title>【更新】ポケモンカードゲーム MEGA 拡張パック ムニキスゼロ BOX</title>
+      <link>https://www.amazon.co.jp/dp/B0FSJXSPPX?tag=tcgauthority-22</link>
+      <description>Amazon | ¥6,780
+▼購入はこちら
+https://www.amazon.co.jp/dp/B0FSJXSPPX?tag=tcgauthority-22</description>
+      <pubDate>Sun, 06 Dec 2026 02:42:02 +0000</pubDate>
+      <guid isPermaLink="false">amazon_B0FSJXSPPX_20261206114202</guid>
+    </item>
     <item>
       <title>【更新】ポケモンカードゲーム MEGA 30th CELEBRATION カードセット フシギダネ・ヒトカゲ・ゼニガメ</title>
       <link>https://www.amazon.co.jp/dp/B0GXCYMRGL?tag=tcgauthority-22</link>
@@ -446,15 +455,6 @@ https://www.amazon.co.jp/dp/B0GXCC7W7Q?tag=tcgauthority-22</description>
 https://www.amazon.co.jp/dp/B0FF3H1B71?tag=tcgauthority-22</description>
       <pubDate>Sat, 05 Dec 2026 14:26:46 +0000</pubDate>
       <guid isPermaLink="false">amazon_B0FF3H1B71_20261205232646</guid>
-    </item>
-    <item>
-      <title>【更新】ワンピースカードゲーム ONE PIECE CARD GAME HEROINES PRECIOUS BOX</title>
-      <link>https://www.amazon.co.jp/dp/B0HPX1CXYV?tag=tcgauthority-22</link>
-      <description>Amazon | ¥21,500
-▼購入はこちら
-https://www.amazon.co.jp/dp/B0HPX1CXYV?tag=tcgauthority-22</description>
-      <pubDate>Sat, 05 Dec 2026 14:20:43 +0000</pubDate>
-      <guid isPermaLink="false">amazon_B0HPX1CXYV_20261205232043</guid>
     </item>
   </channel>
 </rss>
