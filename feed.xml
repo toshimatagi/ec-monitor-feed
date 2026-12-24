@@ -5,7 +5,16 @@
     <link>https://github.com/</link>
     <description>ECサイトの新商品・在庫復活・予約開始を検知するフィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:03:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:09:38 +0000</lastBuildDate>
+    <item>
+      <title>【更新】ポケモンカードゲーム MEGA 拡張パック アビスアイ BOX</title>
+      <link>https://www.amazon.co.jp/dp/B0GP9QHQ3Y?tag=tcgauthority-22</link>
+      <description>Amazon | ¥8,418
+▼購入はこちら
+https://www.amazon.co.jp/dp/B0GP9QHQ3Y?tag=tcgauthority-22</description>
+      <pubDate>Thu, 24 Dec 2026 12:09:38 +0000</pubDate>
+      <guid isPermaLink="false">amazon_B0GP9QHQ3Y_20261224210938</guid>
+    </item>
     <item>
       <title>【更新】ポケモンカードゲーム MEGA 拡張パック ストームエメラルダ BOX</title>
       <link>https://www.amazon.co.jp/dp/B0GP928YDZ?tag=tcgauthority-22</link>
@@ -446,15 +455,6 @@ https://www.amazon.co.jp/dp/B0CMZRM9RJ?tag=tcgauthority-22</description>
 https://www.amazon.co.jp/dp/B0GXCTRZ8L?tag=tcgauthority-22</description>
       <pubDate>Wed, 23 Dec 2026 14:04:55 +0000</pubDate>
       <guid isPermaLink="false">amazon_B0GXCTRZ8L_20261223230455</guid>
-    </item>
-    <item>
-      <title>【更新】ポケモンカードゲーム MEGA 拡張パック アビスアイ BOX</title>
-      <link>https://www.amazon.co.jp/dp/B0GP9QHQ3Y?tag=tcgauthority-22</link>
-      <description>Amazon | ¥9,100
-▼購入はこちら
-https://www.amazon.co.jp/dp/B0GP9QHQ3Y?tag=tcgauthority-22</description>
-      <pubDate>Wed, 23 Dec 2026 13:51:10 +0000</pubDate>
-      <guid isPermaLink="false">amazon_B0GP9QHQ3Y_20261223225110</guid>
     </item>
   </channel>
 </rss>
